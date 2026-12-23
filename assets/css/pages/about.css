@@ -145,7 +145,7 @@
   height: 100%;
   min-height: 0;
   padding: 2rem;
-  background: color-mix(in srgb, white 2%, transparent);
+  background: color-mix(in srgb, var(--color-bg) 98%, white 2%);
   transition: flex-grow 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 

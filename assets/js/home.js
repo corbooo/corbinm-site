@@ -6,6 +6,11 @@ const heroBackground = document.querySelector(".home__hero-background");
 function updateHome() {
   const scroll = Math.max(0, window.scrollY);
   const progress = scroll / window.innerHeight;
+
+  const trailOpacity = 1 - 0.8 * Math.min(progress, 1);
+
+  document.body.style.setProperty("--trail-opacity", trailOpacity);
+
   const visibility = 1 - Math.min(1, Math.max(0, (progress - 0.3) / 0.7));
 
   heroBackground.style.setProperty("--hero-visibility", visibility);

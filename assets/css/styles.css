@@ -6,7 +6,7 @@
   --color-muted: #a8b3be;
   --color-accent: #03d0d0;
   --color-border: rgba(255, 255, 255, 0.14);
-  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface: color-mix(in srgb, var(--color-bg) 95%, white 5%);
 
   --content-width: 77.5rem;
 }
@@ -62,62 +62,33 @@ html {
 /* Ambient background */
 
 .ambient {
+  --trail-opacity: 0.2;
   isolation: isolate;
 }
 
-.ambient-lines {
+.ambient-background {
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-
-  background: repeating-linear-gradient(
-    135deg,
-    transparent 0 280px,
-    rgb(3 208 208 / 0.015) 280px 281px
-  );
 }
 
-.ambient-lines > span {
+.ambient-background::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+
+}
+
+.ambient-background > span {
   position: absolute;
   top: var(--y);
   left: var(--x);
   width: clamp(180px, 24vw, 440px);
   height: 2px;
-
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgb(3 208 208 / 0.45),
-    transparent
-  );
-
+  background: linear-gradient(90deg, transparent, rgb(3 208 208 / 0.45), transparent);
   opacity: 0;
-}
-
-.ambient-lines > span:nth-child(1) {
-  --x: 15%; --y: 20%; --speed: 26s; --delay: -8s;
-}
-
-.ambient-lines > span:nth-child(2) {
-  --x: 45%; --y: 10%; --speed: 32s; --delay: -16s;
-}
-
-.ambient-lines > span:nth-child(3) {
-  --x: 75%; --y: 30%; --speed: 29s; --delay: -12s;
-}
-
-.ambient-lines > span:nth-child(4) {
-  --x: 25%; --y: 65%; --speed: 38s; --delay: -26s;
-}
-
-.ambient-lines > span:nth-child(5) {
-  --x: 60%; --y: 75%; --speed: 34s; --delay: -20s;
-}
-
-.ambient-lines > span:nth-child(6) {
-  --x: 90%; --y: 60%; --speed: 30s; --delay: -4s;
 }
 
 @keyframes ambient-drift {
@@ -127,7 +98,7 @@ html {
   }
 
   15%, 85% {
-    opacity: 1;
+    opacity: var(--trail-opacity, 1);
   }
 
   100% {
@@ -136,8 +107,24 @@ html {
   }
 }
 
+@keyframes ambient-glow {
+  from {
+    transform: translate(-4%, -3%);
+    opacity: 0.6;
+  }
+
+  to {
+    transform: translate(5%, 4%);
+    opacity: 1;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .ambient-lines > span {
+  .ambient-background::before {
+    animation: ambient-glow 24s ease-in-out infinite alternate;
+  }
+
+  .ambient-background > span {
     animation: ambient-drift var(--speed) linear var(--delay) infinite;
   }
 }

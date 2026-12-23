@@ -45,3 +45,33 @@ for (const dialog of document.querySelectorAll(".site-dialog")) {
     }
   });
 }
+
+if (document.body.classList.contains("ambient")) {
+  const background = document.createElement("div");
+  background.className = "ambient-background";
+  background.setAttribute("aria-hidden", "true");
+
+  const trails = [
+    [15, 20, 26, -8],
+    [45, 10, 32, -16],
+    [75, 30, 29, -12],
+    [25, 65, 38, -26],
+    [60, 75, 34, -20],
+    [90, 60, 30, -4],
+    [10, 45, 28, -18],
+    [40, 90, 36, -12],
+    [85, 15, 31, -22],
+    [55, 45, 27, -7]
+  ];
+
+  for (const [x, y, speed, delay] of trails) {
+    const trail = document.createElement("span");
+
+    trail.style.cssText =
+      `--x:${x}%; --y:${y}%; --speed:${speed}s; --delay:${delay}s`;
+
+    background.append(trail);
+  }
+
+  document.body.prepend(background);
+}
