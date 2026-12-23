@@ -6,12 +6,12 @@ const ambientBackground = document.querySelector(".ambient-background");
 
 function updateHome() {
   const scroll = Math.max(0, window.scrollY);
-  const progress = Math.min(scroll / window.innerHeight, 1);
+  const progress = scroll / window.innerHeight;
 
-  header.classList.toggle("is-visible", scroll > 250);
+  header.classList.toggle("is-visible", progress > 0.5);
 
-  const trailOpacity = 1 - progress * 0.8;
-  const visibility = Math.min(1, (1 - progress) / 0.7);
+  const trailOpacity = 1 - Math.min(progress, 1) * 0.8;
+  const visibility = Math.max(0, Math.min(1, (1.5 - progress) / 1.2));
   const offset = reducedMotion.matches
     ? 0
     : Math.min(scroll, window.innerHeight * 1.3) * 0.55;

@@ -51,20 +51,11 @@
 
 .home__hero-background {
   position: absolute;
-  inset: 0 auto -30svh 50%;
+  inset: 0 auto 0 50%;
   width: 100vw;
   transform: translateX(-50%);
   z-index: -1;
-  overflow: hidden;
   pointer-events: none;
-  mask-image: linear-gradient(
-    to bottom,
-    black calc(100% - 42svh),
-    transparent
-  );
-  .home__hero-background {
-    animation: home-logo-enter 1.65s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
 }
 
 .home__hero-background > img {
@@ -80,18 +71,17 @@
     -50%,
     calc(-50% + var(--hero-parallax, 0px))
   );
+  mask-image: linear-gradient(to bottom, black 25%, transparent 76%);
+}
+
+.home__hero-background > .home__hero-blur {
+  filter: blur(18px);
+  mask-image: linear-gradient(to bottom, transparent 25%, black 76%);
 }
 
 @keyframes home-logo-enter {
-  from {
-    opacity: 0;
-    transform: translate(-50%, 16px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(-50%);
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .home__hero-actions {
@@ -125,6 +115,10 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .home__hero-background {
+    animation: home-logo-enter 2.2s ease-in-out 0.1s both;
+  }
+
   .home__hero-bottom {
     animation: hero-enter 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
