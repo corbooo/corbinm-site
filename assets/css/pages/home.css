@@ -24,50 +24,63 @@
 /* Hero */
 
 .home__hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  grid-template-rows: 1fr auto;
   align-items: center;
-  column-gap: clamp(2rem, 5vw, 5rem);
   min-height: 100svh;
-  padding: 4rem 0 2rem;
+  padding: 4rem 0 5rem;
 }
 
-.home__eyebrow-mobile {
-  display: none;
+.home__hero-content {
+  justify-self: center;
+  text-align: center;
+}
+
+.home__hero-content .hero__description {
+  max-width: 58ch;
+  margin-inline: auto;
+}
+
+.home {
+  overflow-x: clip;
+}
+
+.home__hero-background {
+  position: absolute;
+  inset: 0 auto -30svh 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: linear-gradient(
+    to bottom,
+    black calc(100% - 42svh),
+    transparent
+  );
+}
+
+.home__hero-background > img {
+  position: absolute;
+  top: calc(50% - 15svh);
+  left: 50%;
+  width: max(125vw, 135svh);
+  max-width: none;
+  height: auto;
+  opacity: calc(0.10 * var(--hero-visibility, 1));
+  filter: blur(4px);
+  transform: translate(
+    -50%,
+    calc(-50% + var(--hero-parallax, 0px))
+  );
 }
 
 .home__hero-actions {
   gap: 1.75rem;
   margin-top: 2.5rem;
-}
-
-.home__hero-visual {
-  display: grid;
-  place-items: center;
-  min-width: 0;
-  min-height: 360px;
-  background: radial-gradient(
-    circle,
-    color-mix(in srgb, var(--color-accent) 8%, transparent),
-    transparent 70%
-  );
-}
-
-.home__hero-logo {
-  display: block;
-  width: min(100%, 440px);
-  height: auto;
-  filter: drop-shadow(0 0 12px rgb(from var(--color-accent) r g b / 0));
-  transition: transform 0.4s ease, filter 0.4s ease;
-}
-
-.home__hero-logo:hover {
-  transform: scale(1.05);
-  filter: drop-shadow(0 0 12px rgb(from var(--color-accent) r g b / 0.8));
-}
-
-.home__hero-mobile-logo {
-  display: none;
+  justify-content: center;
 }
 
 .home__hero-bottom {
@@ -91,17 +104,22 @@
   pointer-events: none;
 }
 
+.home__hero-school::before {
+  content: " / ";
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .home__hero-mobile-logo,
   .home__hero-bottom {
     animation: hero-enter 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
-  .home__hero-visual,
-  .home__hero-mobile-logo { animation-delay: 0.35s; }
   .home .hero__description { animation-delay: 0.5s; }
   .home__hero-actions { animation-delay: 0.65s; }
   .home__hero-bottom { animation-delay: 0.8s; }
+
+  .home__about-logo:active {
+    transform: scale(0.97);
+  }
 }
 
 .home__about > .section-eyebrow,
@@ -120,6 +138,30 @@
   grid-template-columns: 1fr 2fr;
   gap: 3rem;
   margin-top: 4rem;
+}
+
+.home__about-brand {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.home__about-brand > .section-eyebrow {
+  margin: 0;
+}
+
+.home__about-logo {
+  display: block;
+  width: clamp(100px, 12vw, 160px);
+  height: auto;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home__about-logo:hover {
+    transform: scale(1.06);
+    filter: drop-shadow(0 0 8px rgb(3 208 208 / 0.35));
+  }
 }
 
 .home__about-content {
@@ -213,42 +255,28 @@
     gap: 2rem;
     padding: clamp(8rem, 18svh, 11rem) 0 clamp(6rem, 12svh, 7rem);
   }
+
   .home .hero__eyebrow {
-    margin-bottom: 2.75rem;
+    font-size: clamp(0.62rem, 2.65vw, 0.75rem);
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+  }
+
+  .home__hero-school {
+    display: block;
+  }
+
+  .home__hero-school::before {
+    content: none;
   }
 
   .home .hero__description {
     margin-top: 2.75rem;
   }
 
-  .home__eyebrow-desktop {
-    display: none;
-  }
-
-  .home__eyebrow-mobile {
-    display: inline;
-  }
-
-  .home__title-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-
   .home .hero__title {
     font-size: clamp(2.5rem, 12vw, 3.5rem);
-  }
-
-  .home__hero-visual {
-    display: none;
-  }
-
-  .home__hero-mobile-logo {
-    display: block;
-    width: clamp(60px, 17vw, 76px);
-    height: auto;
-    flex-shrink: 0;
   }
 
   .home__hero-actions {
@@ -271,6 +299,16 @@
     grid-template-columns: 1fr;
     gap: 1.75rem;
     margin-top: 7.5rem;
+  }
+
+  .home__about-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .home__about-logo {
+    width: 76px;
   }
 
   .home__explore {

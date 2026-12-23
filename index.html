@@ -15,7 +15,16 @@
   <meta name="description" content="Corbin Moseman is a Computer Science student at UHCL building software, web applications, and creative digital experiences." />
 </head>
 
-<body class="home">
+<body class="home ambient">
+  <div class="ambient-lines" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  
   <header class="site-header">
     <nav class="site-nav" aria-label="Main navigation">
       <a class="site-nav__logo" href="./" aria-label="Corbin Moseman - Home">
@@ -34,19 +43,20 @@
 
   <main class="site-main">
     <section class="hero home__hero">
-      <div>
+      <div class="home__hero-background" aria-hidden="true">
+        <img src="assets/img/logo.png" alt="" />
+      </div>
+
+      <div class="home__hero-content">
         <p class="section-eyebrow hero__eyebrow">
-          <span class="home__eyebrow-desktop">Computer Science Student / University of Houston - Clear Lake</span>
-          <span class="home__eyebrow-mobile">CS Student / UHCL</span>
+          Computer Science Student
+          <span class="home__hero-school">University of Houston – Clear Lake</span>
         </p>
 
         <div class="home__title-row">
           <h1 class="hero__title">
-            Corbin<br>
-            Moseman<span class="accent">.</span>
+            Corbin Moseman<span class="accent">.</span>
           </h1>
-
-          <img class="home__hero-mobile-logo" src="assets/img/logo.png" alt="" />
         </div>
 
         <p class="hero__description">I build practical, full-stack software across mobile, web, and desktop platforms, with a focus on thoughtful design, maintainable architecture, and solving real-world problems.</p>
@@ -66,10 +76,6 @@
         </div>
       </div>
 
-      <div class="hero__visual home__hero-visual">
-        <img class="home__hero-logo" src="assets/img/logo.png" alt="CM monogram" />
-      </div>
-
       <div class="home__hero-bottom">
         <svg class="home__signature-line signature-line signature-line--hero signature-line--draw" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">
           <path id="hero-signature-path" d="M0 55 C0 37 30 30 100 30 H118 C138 30 148 36 163 32 C188 26 188 10 218 10 C248 10 248 26 273 32 C288 36 298 30 318 30 H900 C970 30 1000 37 1000 55" vector-effect="non-scaling-stroke" />
@@ -82,7 +88,11 @@
     </section>
 
     <section class="home__about scroll-reveal" aria-labelledby="home-about-title">
-      <p class="section-eyebrow">/ About Me</p>
+      <div class="home__about-brand">
+        <p class="section-eyebrow">/ About Me</p>
+        <img class="home__about-logo" src="assets/img/logo.png" alt="CM monogram" />
+      </div>
+
       <div class="home__about-content">
         <h2 class="section-title" id="home-about-title">A little about me.</h2>
 
