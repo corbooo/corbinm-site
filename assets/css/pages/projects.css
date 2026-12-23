@@ -199,7 +199,6 @@
   color: var(--color-text);
   font: inherit;
   font-size: 0.9rem;
-  color-scheme: dark;
 }
 
 .projects__search::placeholder {
@@ -370,14 +369,12 @@
   font-size: 1.25rem;
 }
 
-.projects__gallery-dialog .projects__dialog-gallery {
-  margin-top: 1.5rem;
-}
 
 .projects__dialog-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 1rem;
+  margin-top: 1.5rem;
 }
 
 .projects__dialog-gallery img {

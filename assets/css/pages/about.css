@@ -144,7 +144,6 @@
   min-width: 0;
   height: 100%;
   min-height: 0;
-  padding: 2rem;
   background: color-mix(in srgb, var(--color-bg) 98%, white 2%);
   transition: flex-grow 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -381,7 +380,6 @@
 
   .about__chapter-content {
     inset: 5.5rem 2rem 2rem;
-    overflow: hidden;
   }
   .about__chapter.is-open .about__chapter-toggle {
     pointer-events: none;

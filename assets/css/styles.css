@@ -78,7 +78,9 @@ html {
   content: "";
   position: absolute;
   inset: -20%;
-
+  background:
+    radial-gradient(ellipse at 25% 30%, rgb(from var(--color-accent) r g b / 0.06), transparent 45%),
+    radial-gradient(ellipse at 75% 70%, rgb(48 95 150 / 0.08), transparent 50%);
 }
 
 .ambient-background > span {
@@ -87,8 +89,18 @@ html {
   left: var(--x);
   width: clamp(180px, 24vw, 440px);
   height: 2px;
-  background: linear-gradient(90deg, transparent, rgb(3 208 208 / 0.45), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(from var(--color-accent) r g b / 0.45),
+    transparent
+  );
   opacity: 0;
+}
+
+.ambient-background.is-paused::before,
+.ambient-background.is-paused > span {
+  animation-play-state: paused;
 }
 
 @keyframes ambient-drift {
@@ -154,12 +166,6 @@ html {
   stroke: var(--color-accent);
   stroke-width: 2.5;
   stroke-opacity: 0.65;
-}
-
-.signature-line--hero path {
-  stroke: inherit;
-  stroke-width: inherit;
-  stroke-opacity: inherit;
 }
 
 .signature-line__pulse {

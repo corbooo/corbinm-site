@@ -51,6 +51,7 @@ if (document.body.classList.contains("ambient")) {
   background.className = "ambient-background";
   background.setAttribute("aria-hidden", "true");
 
+  // Horizontal position (%), vertical position (%), duration (s), delay (s)
   const trails = [
     [15, 20, 26, -8],
     [45, 10, 32, -16],
@@ -74,4 +75,11 @@ if (document.body.classList.contains("ambient")) {
   }
 
   document.body.prepend(background);
+
+  function updateAmbientMotion() {
+    background.classList.toggle("is-paused", document.hidden);
+  }
+
+  document.addEventListener("visibilitychange", updateAmbientMotion);
+  updateAmbientMotion();
 }
