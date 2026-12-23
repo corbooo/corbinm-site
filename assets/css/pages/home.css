@@ -53,7 +53,7 @@
   position: absolute;
   inset: 0 auto 0 50%;
   width: 100vw;
-  transform: translateX(-50%);
+  transform: translate(-50%, var(--hero-parallax, 0px));
   z-index: -1;
   pointer-events: none;
 }
@@ -67,10 +67,7 @@
   height: auto;
   opacity: calc(0.10 * var(--hero-visibility, 1));
   filter: blur(4px);
-  transform: translate(
-    -50%,
-    calc(-50% + var(--hero-parallax, 0px))
-  );
+  transform: translate(-50%, -50%);
   mask-image: linear-gradient(to bottom, black 25%, transparent 76%);
 }
 
