@@ -2,23 +2,29 @@
   {
     "id": "uhcl-bs",
     "school": "University of Houston–Clear Lake",
-    "degree": "B.S. in Computer Science",
+    "degree": "B.S. in Computer Science · GPA: 3.58/4.00",
     "start": "2025-08",
     "end": "2027-12",
     "status": "expected",
     "coursework": [
-      "Computer Science 1 (Python)",
+      "Advanced Data Structures & Algorithms",
+      "Software Engineering",
+      "Web Application Development",
+      "Network Protocols",
+      "Computer Organization & Assembly Language",
+      "Data Structures",
+      "Computer Science I (Python)",
+      "Computer Science II (Java)",
       "Discrete Mathematics",
-      "Physics 2",
-      "Statistics",
       "Linear Algebra",
-      "Computer Science 2 (Java)",
-      "Advanced Data Structures (in progress)",
-      "Computer Networks (in progress)",
-      "Software Engineering (in progress)",
-      "Assembly Language (in progress)",
-      "Web Application Development (in progress)",
-      "+ electives"
+      "Probability & Statistics",
+      "Digital Circuits & Lab",
+      "University Physics II & Lab",
+      "Design of Database Systems (Spring 2027)",
+      "Operating Systems (Spring 2027)",
+      "Computer Architecture & Lab (Spring 2027)",
+      "Introduction to AI (Spring 2027)",
+      "Introduction to Generative AI (Spring 2027)"
     ]
   },
   {
@@ -29,10 +35,9 @@
     "end": "2025-05",
     "status": null,
     "coursework": [
-      "Physics 1",
+      "University Physics I",
       "Calculus I & II",
-      "Intro to Engineering",
-      "+ electives"
+      "Introduction to Engineering"
     ]
   }
 ]

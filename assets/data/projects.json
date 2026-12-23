@@ -1,24 +1,65 @@
-
 [
   {
     "id": "onhand",
-    "title": "onhand",
+    "title": "OnHand",
     "category": "Mobile Application",
     "status": "In Development",
-    "featured": false,
+    "featured": true,
     "date": "2026-11-06",
-    "summary": "A mobile-first app for organizing lists, with shared spaces and optional inventory tracking planned.",
-    "description": "onhand is a mobile application I'm developing with React Native, Expo Router, and TypeScript. The current prototype supports creating, renaming, and deleting independent lists, managing their items, and marking purchases. I'm building toward shared Spaces and optional inventory tracking, with persistent storage through FastAPI and PostgreSQL planned. Working on onhand is helping me develop a full-stack application with a maintainable architecture.",
-    "tags": [
-      "React Native",
-      "Expo",
-      "TypeScript"
-    ],
+    "summary": "A full-stack mobile app for shared shopping lists and household inventory tracking.",
+    "description": "OnHand is a mobile-first application I built for organizing shopping lists, inventories, and everyday essentials in personal and shared spaces. Users can invite collaborators, manage access, organize inventory into folders, and link lists with inventories. I developed the React Native client and FastAPI backend, using Supabase for authentication, PostgreSQL for persistent storage, and realtime notifications to synchronize changes. The app also supports offline read caching, optimistic updates, and internal Android builds.",
+    "tags": ["React Native", "TypeScript", "FastAPI", "Expo", "Python", "PostgreSQL", "Supabase", "Supabase Auth", "REST APIs", "SQLite", "Realtime"],
     "links": {
-      "github": null,
+      "github": "https://github.com/corbooo/onhand",
       "demo": null
     },
-    "images": []
+    "images": [
+      "../assets/img/projects/onhand/onhand-Home.png",
+      "../assets/img/projects/onhand/onhand-Inventory.png",
+      "../assets/img/projects/onhand/onhand-List.png",
+      "../assets/img/projects/onhand/onhand-Space.png",
+      "../assets/img/projects/onhand/onhand-SpacesScreen.png"
+    ]
+  },
+  {
+    "id": "cm-core",
+    "title": "CMCore",
+    "category": "Desktop Application",
+    "status": "Personal Release",
+    "featured": true,
+    "date": "2026-12-11",
+    "summary": "A Windows control center for managing my workstation, Ubuntu PC, and Samsung TV.",
+    "description": "CMCore is a WPF desktop application I developed to centralize control of my workstation setup. It manages the Ubuntu PC through SSH and Wake-on-LAN, provides hardware monitoring and connection feedback, and integrates Samsung TV controls, remote desktop mirroring and extension, and Deskflow keyboard and mouse sharing. I organized the application into focused views and device services to keep the code maintainable while automating everyday workflows.",
+    "tags": ["C#", ".NET 10", "WPF", "XAML", "SSH", "Wake-on-LAN", "WebSockets", "Linux", "Networking"],
+    "links": {
+      "github": "https://github.com/corbooo/cm-core",
+      "demo": null
+    },
+    "images": [
+      "../assets/img/projects/cm-core/cm-core-Home.png",
+      "../assets/img/projects/cm-core/cm-core-Openbench.png",
+      "../assets/img/projects/cm-core/cm-core-TV.png"
+    ]
+  },
+  {
+    "id": "cm-core-mobile",
+    "title": "CMCore Mobile",
+    "category": "Mobile Application",
+    "status": "Personal Release",
+    "featured": false,
+    "date": "2026-12-14",
+    "summary": "An Android companion for remotely managing my computers and TV on a local network.",
+    "description": "CMCore Mobile extends my workstation control suite to Android using .NET MAUI. It provides device discovery, power and media controls, hardware monitoring, authenticated SSH command consoles, and a Samsung TV remote. I implemented secure storage for device credentials, SSH host-key verification, connection diagnostics, and signed Android release builds. The app communicates directly with devices on my local network without relying on a cloud backend.",
+    "tags": ["C#", ".NET MAUI", ".NET 10", "XAML", "Android", "SSH", "Wake-on-LAN", "WebSockets", "Networking"],
+    "links": {
+      "github": "https://github.com/corbooo/cm-core-mobile",
+      "demo": null
+    },
+    "images": [
+      "../assets/img/projects/cm-core-mobile/cm-core-mobile-Home.jpg",
+      "../assets/img/projects/cm-core-mobile/cm-core-mobile-Openbench.jpg",
+      "../assets/img/projects/cm-core-mobile/cm-core-mobile-TV.jpg"
+    ]
   },
   {
     "id": "macrocoach-gui",
@@ -26,9 +67,9 @@
     "category": "Desktop Application",
     "featured": true,
     "date": "2026-04-10",
-    "summary": "A desktop dashboard for tracking nutrition, weight, and fitness trends.",
-    "description": "MacroCoachGUI is a Java Swing desktop application I built to make my MacroCoachAPI easier to use. It brings nutrition and bodyweight logging, historical entries, and charts into one interface, so users can follow changes in their fitness data without working directly with API endpoints. Building it helped me connect a desktop frontend to a REST API while practicing interface design, event handling, and organizing a larger Java project.",
-    "tags": ["Java", "Java Swing", "OOP", "REST APIs", "JSON"],
+    "summary": "A Java desktop client for logging fitness data and visualizing historical trends.",
+    "description": "MacroCoachGUI is a Java Swing desktop application built as a client for my MacroCoachAPI. It brings nutrition and bodyweight logging, historical records, summaries, and charts into one graphical interface. I designed reusable UI components and integrated the client with REST endpoints, gaining experience with event-driven programming, API consumption, and separation of presentation and data logic.",
+    "tags": ["Java", "Java Swing", "REST APIs", "OOP", "JSON"],
     "links": {
       "github": "https://github.com/corbooo/MacroCoachGUI",
       "demo": null
@@ -46,8 +87,8 @@
     "category": "Backend API",
     "featured": false,
     "date": "2026-01-20",
-    "summary": "A Python API for nutrition logging and weekly fitness insights.",
-    "description": "MacroCoachAPI is a Python backend I developed to store and analyze nutrition and bodyweight data. Built with FastAPI, SQLite, SQLAlchemy, and Pydantic, it provides endpoints for logging daily entries, retrieving historical records, and generating insights from recent trends. I also explored how past calorie intake and weight changes could inform future targets, making the project a practical introduction to database design, validation, and REST API development.",
+    "summary": "A REST API for storing fitness records and analyzing historical trends.",
+    "description": "MacroCoachAPI is a Python backend I developed to store and analyze historical fitness data. Built with FastAPI, SQLite, SQLAlchemy, and Pydantic, it provides endpoints for recording entries, retrieving historical records, and calculating trend insights. The project strengthened my understanding of relational database design, request validation, and separation of API and business logic.",
     "tags": ["Python", "FastAPI", "SQLAlchemy", "SQLite", "REST APIs", "Pydantic"],
     "links": {
       "github": "https://github.com/corbooo/MacroCoachAPI",
@@ -59,10 +100,10 @@
     "id": "statside",
     "title": "StatSide",
     "category": "Web Application",
-    "featured": true,
+    "featured": false,
     "date": "2026-05-29",
-    "summary": "A sports analytics app for exploring and comparing stats.",
-    "description": "StatSide is an in-progress soccer analytics website focused on making player and team statistics easier to explore. I'm building the frontend with React and Vite, using reusable components and a clean layout to present sports data. The longer-term plan includes API-Football integration, search, side-by-side comparisons, and saved favorites. It's a way for me to combine my interest in soccer with practice in frontend architecture and data-driven web applications.",
+    "summary": "A soccer analytics web app for exploring and comparing player and team statistics.",
+    "description": "StatSide is an in-development soccer analytics web application built with React and Vite. I designed reusable components and responsive interfaces for selecting and comparing players and teams side by side. The project explores data-driven frontend architecture and sports statistics, with expanded live data integration and saved favorites planned.",
     "tags": ["React", "JavaScript", "Vite", "CSS", "REST APIs"],
     "links": {
       "github": "https://github.com/corbooo/StatSide",
@@ -73,14 +114,15 @@
       "../assets/img/projects/statside/StatSide-SelectionInterface.png",
       "../assets/img/projects/statside/StatSide-ComparePlayers.png",
       "../assets/img/projects/statside/StatSide-CompareTeams.png"
-    ]
+    ],
+    "status": "In Development"
   },
   {
     "id": "corbrawl",
     "title": "CorBrawl",
     "category": "Game",
     "status": "Prototype",
-    "featured": true,
+    "featured": false,
     "date": "2026-02-10",
     "summary": "A Java action game with combat, hazards, and an infinite world.",
     "description": "CorBrawl is an early top-down action game prototype I created in Java Swing. The current version explores keyboard movement, mouse aiming, a camera that follows the player through a scrolling world, and basic environmental hazards. The project gave me hands-on experience with game loops, rendering, input handling, and object-oriented organization, while providing a foundation for expanding the gameplay over time.",
@@ -101,9 +143,9 @@
     "status": "Ongoing",
     "featured": false,
     "date": "2026-01-22",
-    "summary": "My personal portfolio, built with HTML, CSS, and JavaScript.",
-    "description": "This portfolio is a website I designed and built from scratch with HTML, CSS, and vanilla JavaScript. It features responsive layouts, custom SVG details, subtle scroll and hover animations, and a searchable, category-filtered project collection powered by JSON. I focused on keeping the design personal and professional while refining accessibility, performance, and a consistent code structure across pages. It's also an ongoing place to experiment with frontend design as I learn new techniques.",
-    "tags": ["Web", "HTML", "CSS", "JavaScript"],
+    "summary": "A responsive, JSON-driven portfolio with searchable projects and experience timelines.",
+    "description": "I designed and built this portfolio from scratch using HTML, CSS, and vanilla JavaScript. It features responsive layouts, custom SVG details, animations, and reusable interface components. JSON files drive the searchable, category-filtered project collection, education and work timelines, and skills sections, making the site easy to maintain as my experience grows.",
+    "tags": ["HTML", "CSS", "JavaScript", "JSON", "Responsive Design", "SVG"],
     "links": {
       "github": "https://github.com/corbooo/corbinm-site",
       "demo": null

@@ -2,38 +2,66 @@
   {
     "category": "Languages",
     "skills": [
+      "C#",
       "Python",
       "Java",
+      "TypeScript",
       "JavaScript",
-      "SQL"
+      "SQL",
+      "x86 Assembly"
     ]
   },
   {
-    "category": "Web Development",
+    "category": "Web & Mobile Development",
     "skills": [
       "HTML",
       "CSS",
       "React",
+      "React Native",
+      "Expo",
       "Vite",
-      "FastAPI",
-      "REST APIs"
+      ".NET MAUI"
     ]
   },
   {
-    "category": "Desktop & Data",
+    "category": "Backend & APIs",
     "skills": [
+      "FastAPI",
+      "ASP.NET Core MVC",
+      "REST APIs",
+      "Pydantic",
+      "Supabase Auth"
+    ]
+  },
+  {
+    "category": "Desktop & Data Visualization",
+    "skills": [
+      ".NET WPF",
+      "XAML",
       "Java Swing",
       "Tkinter",
       "Matplotlib",
-      "SQLAlchemy",
       "Data Visualization"
     ]
   },
   {
-    "category": "Databases",
+    "category": "Databases & ORM",
     "skills": [
+      "PostgreSQL",
       "SQLite",
-      "PostgreSQL"
+      "Supabase",
+      "SQLAlchemy",
+      "Entity Framework Core"
+    ]
+  },
+  {
+    "category": "Systems & Networking",
+    "skills": [
+      "Linux",
+      "SSH",
+      "Wake-on-LAN",
+      "WebSockets",
+      "Network Protocols"
     ]
   },
   {
@@ -42,7 +70,9 @@
       "Git",
       "GitHub",
       "VS Code",
-      "Visual Studio"
+      "Visual Studio",
+      ".NET 10",
+      "Android Development Builds"
     ]
   },
   {
@@ -51,7 +81,8 @@
       "Problem Solving",
       "Communication",
       "Teamwork",
-      "Training"
+      "Training",
+      "Leadership"
     ]
   }
 ]
