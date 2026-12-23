@@ -21,6 +21,10 @@
   pointer-events: auto;
 }
 
+html:has(> body.home) {
+  overflow-x: hidden;
+}
+
 /* Hero */
 
 .home__hero {
@@ -56,6 +60,8 @@
   transform: translate(-50%, var(--hero-parallax, 0px));
   z-index: -1;
   pointer-events: none;
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .home__hero-background > img {
