@@ -24,41 +24,40 @@
   {
     "id": "cm-core",
     "title": "CMCore",
-    "category": "Desktop Application",
+    "category": "Multi-Platform Application",
     "status": "Personal Release",
     "featured": true,
     "date": "2026-12-11",
-    "summary": "A Windows control center for managing my workstation, Ubuntu PC, and Samsung TV.",
-    "description": "CMCore is a WPF desktop application I developed to centralize control of my workstation setup. It manages the Ubuntu PC through SSH and Wake-on-LAN, provides hardware monitoring and connection feedback, and integrates Samsung TV controls, remote desktop mirroring and extension, and Deskflow keyboard and mouse sharing. I organized the application into focused views and device services to keep the code maintainable while automating everyday workflows.",
-    "tags": ["C#", ".NET 10", "WPF", "XAML", "SSH", "Wake-on-LAN", "WebSockets", "Linux", "Networking"],
+    "summary": "A unified device management ecosystem for Windows, Android, and Raspberry Pi.",
+    "description": "CMCore is a multi-platform device management ecosystem I designed and developed to centralize control of my personal computing environment. It includes a native Windows desktop application built with WPF, an Android companion built with .NET MAUI, and an always-on Raspberry Pi dashboard built with ASP.NET Core and Blazor. The system integrates authenticated SSH communication, remote desktop access, Wake-on-LAN, hardware monitoring, media controls, Samsung TV integration, and coordinated device power management. I consolidated all three applications into a unified monorepo while preserving independent build and deployment workflows, emphasizing security, reliability, and maintainable software architecture.",
+    "tags": [
+      "C#",
+      ".NET 10",
+      "WPF",
+      ".NET MAUI",
+      "ASP.NET Core",
+      "Blazor",
+      "Raspberry Pi",
+      "SSH",
+      "Linux",
+      "Networking",
+      "Wake-on-LAN",
+      "WebSockets"
+    ],
     "links": {
-      "github": "https://github.com/corbooo/cm-core",
+      "github": "https://github.com/corbooo/CMCore",
       "demo": null
     },
     "images": [
-      "../assets/img/projects/cm-core/cm-core-Home.png",
-      "../assets/img/projects/cm-core/cm-core-Openbench.png",
-      "../assets/img/projects/cm-core/cm-core-TV.png"
-    ]
-  },
-  {
-    "id": "cm-core-mobile",
-    "title": "CMCore Mobile",
-    "category": "Mobile Application",
-    "status": "Personal Release",
-    "featured": false,
-    "date": "2026-12-14",
-    "summary": "An Android companion for remotely managing my computers and TV on a local network.",
-    "description": "CMCore Mobile extends my workstation control suite to Android using .NET MAUI. It provides device discovery, power and media controls, hardware monitoring, authenticated SSH command consoles, and a Samsung TV remote. I implemented secure storage for device credentials, SSH host-key verification, connection diagnostics, and signed Android release builds. The app communicates directly with devices on my local network without relying on a cloud backend.",
-    "tags": ["C#", ".NET MAUI", ".NET 10", "XAML", "Android", "SSH", "Wake-on-LAN", "WebSockets", "Networking"],
-    "links": {
-      "github": "https://github.com/corbooo/cm-core-mobile",
-      "demo": null
-    },
-    "images": [
-      "../assets/img/projects/cm-core-mobile/cm-core-mobile-Home.jpg",
-      "../assets/img/projects/cm-core-mobile/cm-core-mobile-Openbench.jpg",
-      "../assets/img/projects/cm-core-mobile/cm-core-mobile-TV.jpg"
+      "../assets/img/projects/cmcore/cmcore-desktop-Home.png",
+      "../assets/img/projects/cmcore/cmcore-desktop-Openbench.png",
+      "../assets/img/projects/cmcore/cmcore-desktop-TV.png",
+      "../assets/img/projects/cmcore/cmcore-hub-home.png",
+      "../assets/img/projects/cmcore/cmcore-hub-openbench.png",
+      "../assets/img/projects/cmcore/cmcore-hub-settings.png",
+      "../assets/img/projects/cmcore/cmcore-mobile-Home.jpg",
+      "../assets/img/projects/cmcore/cmcore-mobile-Openbench.jpg",
+      "../assets/img/projects/cmcore/cmcore-mobile-TV.jpg"
     ]
   },
   {
